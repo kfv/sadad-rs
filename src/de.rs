@@ -1,5 +1,6 @@
-// SPDX-License-Identifier: BSD-2-Clause
 // Copyright (c) 2026 Faraz Vahedi <kfv@FreeBSD.org>
+//
+// SPDX-License-Identifier: BSD-2-Clause
 
 //! Lenient readers for answer fields.  The guide types some as numbers
 //! and some as strings, and its own sample reads all of them as strings.

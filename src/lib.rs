@@ -1,5 +1,6 @@
-// SPDX-License-Identifier: BSD-2-Clause
 // Copyright (c) 2026 Faraz Vahedi <kfv@FreeBSD.org>
+//
+// SPDX-License-Identifier: BSD-2-Clause
 
 //! Unofficial client for the internet payment gateway (IPG) of
 //! [Sadad](https://sadadpsp.ir), Bank Melli Iran's payment company: the
